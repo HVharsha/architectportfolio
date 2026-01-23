@@ -49,7 +49,7 @@ export default function AboutSection() {
               {/* Image container */}
 <div className="relative h-full overflow-hidden">
   <Image
-    src="/projects/pavan.png"
+    src="/projects/pavan1.png"
     alt="Pavan S M - Architect"
     fill
     priority

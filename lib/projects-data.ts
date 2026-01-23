@@ -1,7 +1,7 @@
 export interface Project {
   id: string
   title: string
-  category: "Residential" | "Commercial" | "Urban" | "Hospitality" |"Institutional"
+  category: "Residential" | "Commercial" | "Project" | "Hospitality" |"Institutional"
   location: string
   year: string
   thumbnail: string
@@ -13,7 +13,7 @@ export interface Project {
   tools: string[]
   area: string
   client: string
-  status: "Completed" | "In Progress" | "Concept" |"Constructed"
+  status: "Completed" | "In Progress" | "Graduation Project" |"Constructed"|"Works"
 }
 
 export const projects: Project[] = [
@@ -38,6 +38,7 @@ export const projects: Project[] = [
     client: "Private",
     status: "Completed"
   },
+
   {
     id: "Dollar-Bird",
     title: "Dollar Bird Solutions Redefined",
@@ -61,6 +62,7 @@ export const projects: Project[] = [
     client: "Private",
     status: "Completed"
   },
+
   {
     id: "Gsss-SOaW",
     title: "GSSS School of Architecture for Women",
@@ -81,6 +83,7 @@ export const projects: Project[] = [
     client: "Geetha Shishu Shikshana Sangha Trust",
     status: "Constructed"
   },
+
   {
     id: "Rao-villa",
     title: "Rao Villa Interior",
@@ -100,9 +103,10 @@ export const projects: Project[] = [
     materials: ["Marble Wall", "Marble Floor", "RUG", "Wood", "Emulsion Paint"],
     tools: ["Grasshopper", "Solar analysis tools", "Physical light models", "CFD simulation"],
     area: "12,000 sq ft",
-    client: "Cultural Foundation",
+    client: "Private",
     status: "Completed"
   },
+
   {
     id: "jay-residence",
     title: "Mr Jay's Residence",
@@ -125,26 +129,114 @@ export const projects: Project[] = [
     client: "Private",
     status: "Completed"
   },
+
   {
-    id: "vertical-forest",
-    title: "Vertical Forest Housing",
-    category: "Urban",
-    location: "Milan, Italy",
-    year: "2024",
-    thumbnail: "https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?q=80&w=1470&auto=format&fit=crop",
+    id: "Bim-project",
+    title: "BIM Project",
+    category: "Project",
+    location: "NA",
+    year: "2022",
+    thumbnail: "/projects/bimproject/thumbnail.png",
     images: [
-      "https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?q=80&w=1470&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1504615458222-979e04d69a27?q=80&w=1374&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1464082354059-27db6ce50048?q=80&w=1470&auto=format&fit=crop",
+      "/projects/bimproject/7.jpg",
+      "/projects/bimproject/8.jpg",
+      "/projects/bimproject/9.jpg","/projects/bimproject/10.jpg",
     ],
-    description: "A residential tower that hosts a vertical ecosystem, producing oxygen and filtering air for the city.",
-    concept: "Building on Milan's pioneering Bosco Verticale, this project pushes the concept further by integrating agricultural production, rainwater harvesting, and habitat creation into a dense urban housing block.",
-    approach: "Each balcony is designed as a microbiome, with species selected for their air-purifying qualities, seasonal interest, and food production potential. An automated irrigation system using collected rainwater maintains the planting with minimal intervention.",
-    materials: ["Self-healing concrete", "Recycled steel", "Extensive soil systems", "Smart glass"],
-    tools: ["BIM", "Botanical simulation", "Structural optimization", "Ecological modeling"],
-    area: "320,000 sq ft",
-    client: "Coima SGR",
-    status: "In Progress"
+    description: "A comprehensive Building Information Modeling (BIM) project integrating architectural, structural, and MEP systems to achieve coordinated design, clash-free execution, and performance-driven outcomes.",
+    concept: "The project is developed around an integrated BIM workflow where architecture, structure, and services are modeled within a single coordinated digital environment. Emphasis is placed on constructability, accuracy, and real-time coordination between disciplines. Detailed BIM models support visualization, quantity accuracy, and design validation at every stage. Sustainability and efficiency are embedded through energy and carbon performance analysis.",
+    approach: "The workflow began with detailed architectural modeling, followed by structural and MEP integration to ensure spatial and functional alignment. Clash detection was performed iteratively to identify and resolve conflicts before construction. Energy analysis was conducted to evaluate building orientation, envelope performance, and operational efficiency. The model was refined through continuous coordination, ensuring design clarity and execution readiness.",
+    materials: ["NA"],
+    tools: ["AutoCAD", "Revit", "Navisworks", "Lumion", "Enscape"],
+    area: "NA",
+    client: "NA",
+    status: "Completed"
+  },
+
+  {
+    id: "3star-hotel",
+    title: "3 Star Hotel",
+    category: "Hospitality",
+    location: "Sagara, Karnataka",
+    year: "2018",
+    thumbnail: "/projects/3star/thumbnail.png",
+    images: [
+      "/projects/3star/1.jpg",
+      "/projects/3star/2.jpg","/projects/3star/3.png",
+    ],
+    description: "A climate-responsive 3-star hotel in Sagara designed to maximize views, landscape integration, and experiential hospitality.",
+    concept: "The project is envisioned as The Green Escape, where architecture becomes an extension of nature.The form evolves from a simple square footprint into a curved configuration that opens toward the water body.Spatial hierarchy is defined through volumetric separations for different user groups and functions.Private balconies and terraces act as transitional spaces, blending indoor comfort with tropical outdoor living.",
+    approach: "The site is strategically oriented to capitalize on Sagara’s tropical climate and scenic water views.All rooms are planned to maintain unobstructed visual connections to the landscape and water body.The layout prioritizes circulation efficiency while ensuring privacy across accommodation categories.Landscape, built form, and open spaces are carefully integrated to enhance tranquility and guest experience.",
+    materials: ["Exposed concrete", "Natural stone flooring", "Glass railings", "Natural landscaping", "Wooden finishes"],
+    tools: ["SketchUp", "Lumion", "Photoshop", "AutoCAD"],
+    area: "12000 sqm",
+    client: "Private",
+    status: "Completed"
+  },
+
+  {
+    id: "Graduation-project",
+    title: "Knowledge Management Centre",
+    category: "Institutional",
+    location: "Mysore, Karnataka",
+    year: "2019",
+    thumbnail: "/projects/graduationproject/thumbnail.png",
+    images: [
+      "/projects/graduationproject/thumbnail.png",
+      "/projects/graduationproject/1.png",
+      "/projects/graduationproject/2.png","/projects/graduationproject/3.jpg",
+    ],
+    description: "A comprehensive Building Information Modeling (BIM) project integrating architectural, structural, and MEP systems to achieve coordinated design, clash-free execution, and performance-driven outcomes.",
+    concept: "The Knowledge Management Centre, developed as my 7th semester architectural design project in Mysuru city, represents a thoughtful integration of educational and public spaces within its urban context.Strategically positioned along Hunsur Road with the scenic Kukaralli Lake as its backdrop, the facility creates an inspiring environment for learning and community engagement. The project's design emphasizes the vital role of libraries as democratic spaces that foster intellectual growth and social interaction in our digital age. By carefully orchestrating the interplay between public and semi-public zones, the design promotes both focused study and collaborative learning. The Knowledge Management Centre exemplifies the modern vision of libraries as dynamic, multi-functional spaces that adapt to evolving user needs while democratizing knowledge and fostering community development.",
+    approach: "An interconnected double-height space creates a seamless spatial experience, eliminating the sense of confinement within a traditional rectangular room. Simultaneously, it maintains a sense of personal space, fostering focus and concentration. The library floors are strategically designed to ensure visual connectivity and ease of while preserving the access essence of openness.The Knowledge Management Centre features a primary pedestrian gateway leading to three distinct entrances: central for the library and two sides for the auditorium, ensuring smooth circulation flow. Car parking occupies the southern portion while bus parking, basement access, and service areas are placed along the north. An amphitheater situated at the rear provides a natural outdoor venue for community activities.",
+    materials: ["NA"],
+    tools: ["AutoCAD", "Revit", "Navisworks", "Lumion", "Enscape"],
+    area: "10,115 sqm",
+    client: "NA",
+    status: "Graduation Project"
+  },
+
+  {
+    id: "Graduation-project2",
+    title: "The Eco Tower",
+    category: "Commercial",
+    location: "Pune, India",
+    year: "2020",
+    thumbnail: "/projects/ecotower/thumbnail.png",
+    images: [
+      "/projects/ecotower/1.png","projects/ecotower/2.png","projects/ecotower/3.png",
+      "projects/ecotower/4.jpg","projects/ecotower/5.jpg","projects/ecotower/6.jpg",
+      "projects/ecotower/7.jpg",
+    ],
+    description: "A mixed-use high-rise development in Pune integrating commercial, residential, and public spaces through sustainable design and vertical connectivity.",
+    concept: "The Eco Tower is conceived as a response to rapid urbanization and land scarcity in metropolitan cities like Pune.The project combines residential, commercial, retail, and public functions within a single vertical structure to promote compact urban living.Sustainability is central to the concept, incorporating passive design strategies, green technologies, and climate-responsive planning.Sky gardens and elevated public spaces reconnect occupants with nature at multiple levels.The design fosters community interaction while reducing environmental impact and transportation dependency.",
+    approach: "The site planning ensures seamless connectivity between the Commercial Tower, Residential Tower, Mall, and Hypermarket with clearly defined entries.Building forms are oriented and shaped to minimize vortex effect and improve wind performance.Sky gardens and sky tracks are strategically introduced to enhance ventilation, create microclimates, and serve as social spaces.Sun path analysis informs façade design and massing to optimize daylight and reduce heat gain.Efficient circulation, parking distribution, and service zoning support smooth operation of the mixed-use complex.",
+    materials: ["NA"],
+    tools: ["AutoCAD", "Revit", "Navisworks", "Lumion", "Enscape"],
+    area: "50,585 sqm",
+    client: "NA",
+    status: "Graduation Project"
+  },
+
+   {
+    id: "works",
+    title: "Rhino 3D & Grasshopper Works",
+    category: "Project",
+    location: "Mysuru, India",
+    year: "2023",
+    thumbnail: "/projects/works/thumbnail.png",
+    images: [
+      "/projects/works/1.png","/projects/works/2.png","/projects/works/3.png",
+      "/projects/works/4.png","/projects/works/5.png","/projects/works/6.jpg",
+      
+    ],
+    description: "Parametric form explorations and detailed furniture designs developed using Rhino–Grasshopper workflows and precise technical drawings.",
+    concept: "NA",
+    approach: "NA",
+    materials: ["NA"],
+    tools: [ "Navisworks", "Rhino 3D"],
+    area: "NA",
+    client: "NA",
+    status: "Works"
   },
 ]
 

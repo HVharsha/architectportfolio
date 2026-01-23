@@ -51,8 +51,8 @@ export default function Footer() {
                   <span className="text-primary font-display text-xl font-bold" style={{ fontFamily: 'var(--font-display)' }}>M</span>
                 </div>
                 <div>
-                  <span className="text-foreground text-lg font-display font-bold block" style={{ fontFamily: 'var(--font-display)' }}>Marcus Chen</span>
-                  <span className="text-muted-foreground text-xs tracking-widest uppercase">Architecture Studio</span>
+                  <span className="text-foreground text-lg font-display font-bold block" style={{ fontFamily: 'var(--font-display)' }}>Pavan S M</span>
+                  <span className="text-muted-foreground text-xs tracking-widest uppercase">Architecture </span>
                 </div>
               </div>
             </Link>
@@ -91,7 +91,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-16 pt-8 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-muted-foreground text-sm">
-            &copy; {new Date().getFullYear()} Marcus Chen Architecture. All rights reserved.
+            &copy; {new Date().getFullYear()} Pavan S M Architecture. All rights reserved.
           </p>
           <div className="flex items-center gap-6 text-sm text-muted-foreground">
             <Link href="#" className="hover:text-foreground transition-colors">Privacy Policy</Link>
